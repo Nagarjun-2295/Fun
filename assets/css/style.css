@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.screen {
+    min-height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin: 15px 0;
+    width: 220px;
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#yesBtn {
+    background: white;
+    color: #ff4e50;
+}
+
+#noBtn {
+    background: #ff4e50;
+    color: white;
+    position: relative;
+}
+
+.loveText {
+    font-size: 48px;
+    animation: zoomIn 2s ease forwards;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 30px;
+}
+
+.frame {
+    background: white;
+    padding: 10px;
+    border: 8px solid gold;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    color: black;
+}
+
+.frame img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.endingNote {
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+/* .letterBox {
+    max-width: 600px;
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    font-size: 18px;
+    line-height: 1.6;
+} */
+
+#loveInput {
+    padding: 12px;
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 15px;
+}
+
+.letterBox {
+    background: #fff8f0;          /* warm paper color */
+    color: #3a3a3a;
+    max-width: 720px;
+    padding: 60px 50px;
+    border-radius: 12px;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.25);
+    font-family: "Georgia", serif;
+    line-height: 1.9;
+    text-align: left;
+    position: relative;
+    animation: fadeInLetter 1.5s ease forwards;
+}
+
+.letterBox h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 34px;
+}
+.signature {
+    display: block;
+    text-align: right;
+    font-family: "Brush Script MT", cursive;
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.txtallign {
+    display: block;
+    text-align: right;
+}

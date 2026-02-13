@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Love Story ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="assets/music/Minnalvala.mp3" loop></audio>
+
+<!-- PASSWORD SCREEN -->
+<div class="screen active" id="passwordScreen">
+    <div class="card">
+        <h1>Our Love Story</h1>
+         <p>The day our love story officially began 💍❤️</p>
+
+        <input type="date" id="passwordInput"  max="today">
+        <button onclick="checkPassword()">Unlock 💌</button>
+        <p id="errorMsg"></p>
+    </div>
+</div>
+
+<!-- QUESTION SCREEN -->
+<div class="screen" id="questionScreen">
+    <h1 class="fade-in">Will You Be My Valentine Forever? ❤️</h1>
+    <div class="buttons">
+        <button id="yesBtn" onclick="sayYes()">Yes 💖</button>
+        <button id="noBtn">No 😜</button>
+    </div>
+     <p>Don't waste your time to follow the No 😜</p>
+</div>
+
+<!-- FINAL SCREEN -->
+<div class="screen" id="finalScreen">
+    <h1 class="loveText">I LOVE YOU ❤️</h1>
+</div>
+
+<!-- MEMORIES -->
+<div class="screen" id="memoriesScreen">
+    <h1>Our Beautiful Journey ❤️</h1>
+    <div class="gallery" id="gallery"></div>
+    <p class="endingNote">You are my today, tomorrow & forever ❤️</p>
+    <button onclick="goToConfession()">Next 💕</button>
+
+</div>
+
+<!-- CONFESSION SCREEN -->
+<div class="screen" id="confessionScreen">
+    <h1>One Last Thing ❤️</h1>
+    <p>Type <b>I love you Arjun</b> to unock my surprise Love letter 💌</p>
+
+    <input type="text" id="loveInput" placeholder="Type here...">
+    <button onclick="checkLoveText()">Submit 💖</button>
+
+    <p id="loveError"></p>
+</div>
+
+<!-- LETTER SCREEN -->
+<div class="screen" id="letterScreen">
+    <div class="letterBox">
+        <h1>💌 My Love Letter</h1>
+        <p id="typedLetter"></p>
+    </div>
+</div>
+
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
